@@ -1,0 +1,6 @@
+{
+  "name": "biome.minecraft.deep_dark",
+  "description": "$(bugsandbiomes_count:catalog/overworld/deep_dark)",
+  "icon": "minecraft:sculk",
+  "parent": "bugsandbiomes:catalog/overworld/caves_and_void"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "biome.minecraft.badlands",
+  "description": "$(bugsandbiomes_count:catalog/overworld/badlands)",
+  "icon": "minecraft:red_sand",
+  "parent": "bugsandbiomes:catalog/overworld/drylands"
+}

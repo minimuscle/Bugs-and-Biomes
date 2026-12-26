@@ -1,0 +1,13 @@
+{
+  "name": "item.bugsandbiomes.clipper",
+  "category": "bugsandbiomes:catalog/overworld/mangrove_swamp",
+  "icon": "bugsandbiomes:clipper",
+  "advancement": "bugsandbiomes:discoveries/clipper",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "bugsandbiomes:clipper",
+      "text": "$(bold)Habitat$()$(br)Mangrove Swamp and Sparse Jungle$(br2)Pale patches interrupt the dark veins and borders of the blue-green wings."
+    }
+  ]
+}

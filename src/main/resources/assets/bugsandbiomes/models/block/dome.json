@@ -1,0 +1,539 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "minecraft:block/spruce_planks",
+    "base": "bugsandbiomes:block/dome_base",
+    "glass": "bugsandbiomes:block/dome_glass"
+  },
+  "elements": [
+    {
+      "name": "Round wood base north",
+      "from": [3.27, 0, 1.4],
+      "to": [12.73, 3, 1.4],
+      "faces": {
+        "north": {"texture": "#base", "uv": [8.5, 0, 15.5, 16]}
+      }
+    },
+    {
+      "name": "Round wood base south",
+      "from": [3.27, 0, 14.6],
+      "to": [12.73, 3, 14.6],
+      "faces": {
+        "south": {"texture": "#base", "uv": [8.5, 0, 15.5, 16]}
+      }
+    },
+    {
+      "name": "Round wood base west",
+      "from": [1.4, 0, 3.27],
+      "to": [1.4, 3, 12.73],
+      "faces": {
+        "west": {"texture": "#base", "uv": [8.5, 0, 15.5, 16]}
+      }
+    },
+    {
+      "name": "Round wood base east",
+      "from": [14.6, 0, 3.27],
+      "to": [14.6, 3, 12.73],
+      "faces": {
+        "east": {"texture": "#base", "uv": [8.5, 0, 15.5, 16]}
+      }
+    },
+    {
+      "name": "Round wood base corner -1,-1",
+      "from": [1.0127, 0, 2.335],
+      "to": [3.6573, 3, 2.335],
+      "rotation": {"origin": [2.335, 0, 2.335], "axis": "y", "angle": 45},
+      "faces": {
+        "north": {"texture": "#base", "uv": [10, 0, 14, 16]}
+      }
+    },
+    {
+      "name": "Round wood base corner -1,1",
+      "from": [1.0127, 0, 13.665],
+      "to": [3.6573, 3, 13.665],
+      "rotation": {"origin": [2.335, 0, 13.665], "axis": "y", "angle": -45},
+      "faces": {
+        "south": {"texture": "#base", "uv": [10, 0, 14, 16]}
+      }
+    },
+    {
+      "name": "Round wood base corner 1,-1",
+      "from": [12.3427, 0, 2.335],
+      "to": [14.9873, 3, 2.335],
+      "rotation": {"origin": [13.665, 0, 2.335], "axis": "y", "angle": -45},
+      "faces": {
+        "north": {"texture": "#base", "uv": [10, 0, 14, 16]}
+      }
+    },
+    {
+      "name": "Round wood base corner 1,1",
+      "from": [12.3427, 0, 13.665],
+      "to": [14.9873, 3, 13.665],
+      "rotation": {"origin": [13.665, 0, 13.665], "axis": "y", "angle": 45},
+      "faces": {
+        "south": {"texture": "#base", "uv": [10, 0, 14, 16]}
+      }
+    },
+    {
+      "name": "Wood base down center",
+      "from": [3.27, 0, 1.4],
+      "to": [12.73, 0, 14.6],
+      "faces": {
+        "down": {"texture": "#base", "uv": [1.1333, 0.0, 6.8667, 16.0]}
+      }
+    },
+    {
+      "name": "Wood base down west",
+      "from": [1.4, 0, 3.27],
+      "to": [3.27, 0, 12.73],
+      "faces": {
+        "down": {"texture": "#base", "uv": [0.0, 2.2667, 1.1333, 13.7333]}
+      }
+    },
+    {
+      "name": "Wood base down east",
+      "from": [12.73, 0, 3.27],
+      "to": [14.6, 0, 12.73],
+      "faces": {
+        "down": {"texture": "#base", "uv": [6.8667, 2.2667, 8.0, 13.7333]}
+      }
+    },
+    {
+      "name": "Wood base down corner -1,-1",
+      "from": [1.4802, 0.002, 2.1414],
+      "to": [4.1248, 0.002, 3.4636],
+      "rotation": {"origin": [2.8025, 0.002, 2.8025], "axis": "y", "angle": 45},
+      "faces": {
+        "down": {"texture": "#base", "uv": [1, 3, 3, 6]}
+      }
+    },
+    {
+      "name": "Wood base down corner -1,1",
+      "from": [1.4802, 0.002, 12.5364],
+      "to": [4.1248, 0.002, 13.8586],
+      "rotation": {"origin": [2.8025, 0.002, 13.1975], "axis": "y", "angle": -45},
+      "faces": {
+        "down": {"texture": "#base", "uv": [1, 3, 3, 6]}
+      }
+    },
+    {
+      "name": "Wood base down corner 1,-1",
+      "from": [11.8752, 0.002, 2.1414],
+      "to": [14.5198, 0.002, 3.4636],
+      "rotation": {"origin": [13.1975, 0.002, 2.8025], "axis": "y", "angle": -45},
+      "faces": {
+        "down": {"texture": "#base", "uv": [1, 3, 3, 6]}
+      }
+    },
+    {
+      "name": "Wood base down corner 1,1",
+      "from": [11.8752, 0.002, 12.5364],
+      "to": [14.5198, 0.002, 13.8586],
+      "rotation": {"origin": [13.1975, 0.002, 13.1975], "axis": "y", "angle": 45},
+      "faces": {
+        "down": {"texture": "#base", "uv": [1, 3, 3, 6]}
+      }
+    },
+    {
+      "name": "Wood base up center",
+      "from": [3.27, 3, 1.4],
+      "to": [12.73, 3, 14.6],
+      "faces": {
+        "up": {"texture": "#base", "uv": [1.1333, 0.0, 6.8667, 16.0]}
+      }
+    },
+    {
+      "name": "Wood base up west",
+      "from": [1.4, 3, 3.27],
+      "to": [3.27, 3, 12.73],
+      "faces": {
+        "up": {"texture": "#base", "uv": [0.0, 2.2667, 1.1333, 13.7333]}
+      }
+    },
+    {
+      "name": "Wood base up east",
+      "from": [12.73, 3, 3.27],
+      "to": [14.6, 3, 12.73],
+      "faces": {
+        "up": {"texture": "#base", "uv": [6.8667, 2.2667, 8.0, 13.7333]}
+      }
+    },
+    {
+      "name": "Wood base up corner -1,-1",
+      "from": [1.4802, 2.998, 2.1414],
+      "to": [4.1248, 2.998, 3.4636],
+      "rotation": {"origin": [2.8025, 2.998, 2.8025], "axis": "y", "angle": 45},
+      "faces": {
+        "up": {"texture": "#base", "uv": [1, 3, 3, 6]}
+      }
+    },
+    {
+      "name": "Wood base up corner -1,1",
+      "from": [1.4802, 2.998, 12.5364],
+      "to": [4.1248, 2.998, 13.8586],
+      "rotation": {"origin": [2.8025, 2.998, 13.1975], "axis": "y", "angle": -45},
+      "faces": {
+        "up": {"texture": "#base", "uv": [1, 3, 3, 6]}
+      }
+    },
+    {
+      "name": "Wood base up corner 1,-1",
+      "from": [11.8752, 2.998, 2.1414],
+      "to": [14.5198, 2.998, 3.4636],
+      "rotation": {"origin": [13.1975, 2.998, 2.8025], "axis": "y", "angle": -45},
+      "faces": {
+        "up": {"texture": "#base", "uv": [1, 3, 3, 6]}
+      }
+    },
+    {
+      "name": "Wood base up corner 1,1",
+      "from": [11.8752, 2.998, 12.5364],
+      "to": [14.5198, 2.998, 13.8586],
+      "rotation": {"origin": [13.1975, 2.998, 13.1975], "axis": "y", "angle": 45},
+      "faces": {
+        "up": {"texture": "#base", "uv": [1, 3, 3, 6]}
+      }
+    },
+    {
+      "name": "Glass 1 north",
+      "from": [3.7, 3, 2],
+      "to": [12.3, 11.5, 2],
+      "shade": false,
+      "faces": {
+        "north": {"texture": "#glass", "uv": [0.375, 0.375, 3.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 1 south",
+      "from": [3.7, 3, 14],
+      "to": [12.3, 11.5, 14],
+      "shade": false,
+      "faces": {
+        "south": {"texture": "#glass", "uv": [12.375, 0.375, 15.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 1 west",
+      "from": [2, 3, 3.7],
+      "to": [2, 11.5, 12.3],
+      "shade": false,
+      "faces": {
+        "west": {"texture": "#glass", "uv": [0.375, 0.375, 3.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 1 east",
+      "from": [14, 3, 3.7],
+      "to": [14, 11.5, 12.3],
+      "shade": false,
+      "faces": {
+        "east": {"texture": "#glass", "uv": [0.375, 0.375, 3.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 1 corner -1,-1",
+      "from": [1.6479, 3, 2.85],
+      "to": [4.0521, 11.5, 2.85],
+      "rotation": {"origin": [2.85, 0, 2.85], "axis": "y", "angle": 45},
+      "shade": false,
+      "faces": {
+        "north": {"texture": "#glass", "uv": [4.375, 0.375, 7.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 1 corner -1,1",
+      "from": [1.6479, 3, 13.15],
+      "to": [4.0521, 11.5, 13.15],
+      "rotation": {"origin": [2.85, 0, 13.15], "axis": "y", "angle": -45},
+      "shade": false,
+      "faces": {
+        "south": {"texture": "#glass", "uv": [4.375, 0.375, 7.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 1 corner 1,-1",
+      "from": [11.9479, 3, 2.85],
+      "to": [14.3521, 11.5, 2.85],
+      "rotation": {"origin": [13.15, 0, 2.85], "axis": "y", "angle": -45},
+      "shade": false,
+      "faces": {
+        "north": {"texture": "#glass", "uv": [4.375, 0.375, 7.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 1 corner 1,1",
+      "from": [11.9479, 3, 13.15],
+      "to": [14.3521, 11.5, 13.15],
+      "rotation": {"origin": [13.15, 0, 13.15], "axis": "y", "angle": 45},
+      "shade": false,
+      "faces": {
+        "south": {"texture": "#glass", "uv": [4.375, 0.375, 7.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 1 shoulder",
+      "from": [2, 11.5, 2],
+      "to": [14, 11.5, 14],
+      "shade": false,
+      "faces": {
+        "up": {"texture": "#glass", "uv": [0.375, 4.375, 3.625, 7.625]}
+      }
+    },
+    {
+      "name": "Glass 2 north",
+      "from": [4.25, 11.5, 2.75],
+      "to": [11.75, 12.75, 2.75],
+      "shade": false,
+      "faces": {
+        "north": {"texture": "#glass", "uv": [8.375, 0.375, 11.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 2 south",
+      "from": [4.25, 11.5, 13.25],
+      "to": [11.75, 12.75, 13.25],
+      "shade": false,
+      "faces": {
+        "south": {"texture": "#glass", "uv": [8.375, 0.375, 11.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 2 west",
+      "from": [2.75, 11.5, 4.25],
+      "to": [2.75, 12.75, 11.75],
+      "shade": false,
+      "faces": {
+        "west": {"texture": "#glass", "uv": [8.375, 0.375, 11.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 2 east",
+      "from": [13.25, 11.5, 4.25],
+      "to": [13.25, 12.75, 11.75],
+      "shade": false,
+      "faces": {
+        "east": {"texture": "#glass", "uv": [8.375, 0.375, 11.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 2 corner -1,-1",
+      "from": [2.4393, 11.5, 3.5],
+      "to": [4.5607, 12.75, 3.5],
+      "rotation": {"origin": [3.5, 0, 3.5], "axis": "y", "angle": 45},
+      "shade": false,
+      "faces": {
+        "north": {"texture": "#glass", "uv": [4.375, 0.375, 7.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 2 corner -1,1",
+      "from": [2.4393, 11.5, 12.5],
+      "to": [4.5607, 12.75, 12.5],
+      "rotation": {"origin": [3.5, 0, 12.5], "axis": "y", "angle": -45},
+      "shade": false,
+      "faces": {
+        "south": {"texture": "#glass", "uv": [4.375, 0.375, 7.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 2 corner 1,-1",
+      "from": [11.4393, 11.5, 3.5],
+      "to": [13.5607, 12.75, 3.5],
+      "rotation": {"origin": [12.5, 0, 3.5], "axis": "y", "angle": -45},
+      "shade": false,
+      "faces": {
+        "north": {"texture": "#glass", "uv": [4.375, 0.375, 7.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 2 corner 1,1",
+      "from": [11.4393, 11.5, 12.5],
+      "to": [13.5607, 12.75, 12.5],
+      "rotation": {"origin": [12.5, 0, 12.5], "axis": "y", "angle": 45},
+      "shade": false,
+      "faces": {
+        "south": {"texture": "#glass", "uv": [4.375, 0.375, 7.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 2 shoulder",
+      "from": [2.75, 12.75, 2.75],
+      "to": [13.25, 12.75, 13.25],
+      "shade": false,
+      "faces": {
+        "up": {"texture": "#glass", "uv": [4.375, 4.375, 7.625, 7.625]}
+      }
+    },
+    {
+      "name": "Glass 3 north",
+      "from": [4.95, 12.75, 3.65],
+      "to": [11.05, 14, 3.65],
+      "shade": false,
+      "faces": {
+        "north": {"texture": "#glass", "uv": [8.375, 0.375, 11.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 3 south",
+      "from": [4.95, 12.75, 12.35],
+      "to": [11.05, 14, 12.35],
+      "shade": false,
+      "faces": {
+        "south": {"texture": "#glass", "uv": [8.375, 0.375, 11.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 3 west",
+      "from": [3.65, 12.75, 4.95],
+      "to": [3.65, 14, 11.05],
+      "shade": false,
+      "faces": {
+        "west": {"texture": "#glass", "uv": [8.375, 0.375, 11.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 3 east",
+      "from": [12.35, 12.75, 4.95],
+      "to": [12.35, 14, 11.05],
+      "shade": false,
+      "faces": {
+        "east": {"texture": "#glass", "uv": [8.375, 0.375, 11.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 3 corner -1,-1",
+      "from": [3.3808, 12.75, 4.3],
+      "to": [5.2192, 14, 4.3],
+      "rotation": {"origin": [4.3, 0, 4.3], "axis": "y", "angle": 45},
+      "shade": false,
+      "faces": {
+        "north": {"texture": "#glass", "uv": [4.375, 0.375, 7.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 3 corner -1,1",
+      "from": [3.3808, 12.75, 11.7],
+      "to": [5.2192, 14, 11.7],
+      "rotation": {"origin": [4.3, 0, 11.7], "axis": "y", "angle": -45},
+      "shade": false,
+      "faces": {
+        "south": {"texture": "#glass", "uv": [4.375, 0.375, 7.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 3 corner 1,-1",
+      "from": [10.7808, 12.75, 4.3],
+      "to": [12.6192, 14, 4.3],
+      "rotation": {"origin": [11.7, 0, 4.3], "axis": "y", "angle": -45},
+      "shade": false,
+      "faces": {
+        "north": {"texture": "#glass", "uv": [4.375, 0.375, 7.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 3 corner 1,1",
+      "from": [10.7808, 12.75, 11.7],
+      "to": [12.6192, 14, 11.7],
+      "rotation": {"origin": [11.7, 0, 11.7], "axis": "y", "angle": 45},
+      "shade": false,
+      "faces": {
+        "south": {"texture": "#glass", "uv": [4.375, 0.375, 7.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 3 shoulder",
+      "from": [3.65, 14, 3.65],
+      "to": [12.35, 14, 12.35],
+      "shade": false,
+      "faces": {
+        "up": {"texture": "#glass", "uv": [8.375, 4.375, 11.625, 7.625]}
+      }
+    },
+    {
+      "name": "Glass 4 north",
+      "from": [5.95, 14, 5],
+      "to": [10.05, 15.25, 5],
+      "shade": false,
+      "faces": {
+        "north": {"texture": "#glass", "uv": [8.375, 0.375, 11.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 4 south",
+      "from": [5.95, 14, 11],
+      "to": [10.05, 15.25, 11],
+      "shade": false,
+      "faces": {
+        "south": {"texture": "#glass", "uv": [8.375, 0.375, 11.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 4 west",
+      "from": [5, 14, 5.95],
+      "to": [5, 15.25, 10.05],
+      "shade": false,
+      "faces": {
+        "west": {"texture": "#glass", "uv": [8.375, 0.375, 11.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 4 east",
+      "from": [11, 14, 5.95],
+      "to": [11, 15.25, 10.05],
+      "shade": false,
+      "faces": {
+        "east": {"texture": "#glass", "uv": [8.375, 0.375, 11.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 4 corner -1,-1",
+      "from": [4.8032, 14, 5.475],
+      "to": [6.1468, 15.25, 5.475],
+      "rotation": {"origin": [5.475, 0, 5.475], "axis": "y", "angle": 45},
+      "shade": false,
+      "faces": {
+        "north": {"texture": "#glass", "uv": [4.375, 0.375, 7.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 4 corner -1,1",
+      "from": [4.8032, 14, 10.525],
+      "to": [6.1468, 15.25, 10.525],
+      "rotation": {"origin": [5.475, 0, 10.525], "axis": "y", "angle": -45},
+      "shade": false,
+      "faces": {
+        "south": {"texture": "#glass", "uv": [4.375, 0.375, 7.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 4 corner 1,-1",
+      "from": [9.8532, 14, 5.475],
+      "to": [11.1968, 15.25, 5.475],
+      "rotation": {"origin": [10.525, 0, 5.475], "axis": "y", "angle": -45},
+      "shade": false,
+      "faces": {
+        "north": {"texture": "#glass", "uv": [4.375, 0.375, 7.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass 4 corner 1,1",
+      "from": [9.8532, 14, 10.525],
+      "to": [11.1968, 15.25, 10.525],
+      "rotation": {"origin": [10.525, 0, 10.525], "axis": "y", "angle": 45},
+      "shade": false,
+      "faces": {
+        "south": {"texture": "#glass", "uv": [4.375, 0.375, 7.625, 3.625]}
+      }
+    },
+    {
+      "name": "Glass crown",
+      "from": [5, 15.25, 5],
+      "to": [11, 15.25, 11],
+      "shade": false,
+      "faces": {
+        "up": {"texture": "#glass", "uv": [12.375, 4.375, 15.625, 7.625]}
+      }
+    }
+  ]
+}

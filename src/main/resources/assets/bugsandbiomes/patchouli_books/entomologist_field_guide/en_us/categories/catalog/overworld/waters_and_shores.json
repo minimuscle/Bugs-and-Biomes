@@ -1,0 +1,7 @@
+{
+  "name": "Waters & Shores",
+  "description": "$(bugsandbiomes_count:catalog/overworld/waters_and_shores)$(br2)Choose a biome to browse its discoveries.",
+  "icon": "minecraft:kelp",
+  "parent": "bugsandbiomes:catalog/overworld",
+  "sortnum": 5
+}

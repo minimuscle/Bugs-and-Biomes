@@ -1,0 +1,7 @@
+{
+  "name": "Caves & Void",
+  "description": "$(bugsandbiomes_count:catalog/overworld/caves_and_void)$(br2)Choose a biome to browse its discoveries.",
+  "icon": "minecraft:moss_block",
+  "parent": "bugsandbiomes:catalog/overworld",
+  "sortnum": 6
+}

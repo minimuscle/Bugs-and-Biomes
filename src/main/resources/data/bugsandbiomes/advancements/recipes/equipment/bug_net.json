@@ -1,0 +1,17 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_string": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{ "items": ["minecraft:string"] }]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": { "recipe": "bugsandbiomes:bug_net" }
+    }
+  },
+  "requirements": [["has_string", "has_the_recipe"]],
+  "rewards": { "recipes": ["bugsandbiomes:bug_net"] }
+}

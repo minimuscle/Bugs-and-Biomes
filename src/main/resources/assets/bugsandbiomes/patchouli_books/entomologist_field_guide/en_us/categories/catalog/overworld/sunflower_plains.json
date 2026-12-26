@@ -1,0 +1,6 @@
+{
+  "name": "biome.minecraft.sunflower_plains",
+  "description": "$(bugsandbiomes_count:catalog/overworld/sunflower_plains)",
+  "icon": "minecraft:sunflower",
+  "parent": "bugsandbiomes:catalog/overworld/fields_and_wetlands"
+}

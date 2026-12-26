@@ -1,0 +1,6 @@
+{
+  "name": "biome.minecraft.frozen_river",
+  "description": "$(bugsandbiomes_count:catalog/overworld/frozen_river)",
+  "icon": "minecraft:ice",
+  "parent": "bugsandbiomes:catalog/overworld/waters_and_shores"
+}

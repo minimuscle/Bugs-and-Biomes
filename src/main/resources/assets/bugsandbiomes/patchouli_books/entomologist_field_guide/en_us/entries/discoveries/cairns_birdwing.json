@@ -1,0 +1,13 @@
+{
+  "name": "item.bugsandbiomes.cairns_birdwing",
+  "category": "bugsandbiomes:catalog/overworld/bamboo_jungle",
+  "icon": "bugsandbiomes:cairns_birdwing",
+  "advancement": "bugsandbiomes:discoveries/cairns_birdwing",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "bugsandbiomes:cairns_birdwing",
+      "text": "$(bold)Habitat$()$(br)Bamboo Jungle and Mangrove Swamp$(br2)A large, long-winged birdwing with green markings and golden hindwing patches."
+    }
+  ]
+}

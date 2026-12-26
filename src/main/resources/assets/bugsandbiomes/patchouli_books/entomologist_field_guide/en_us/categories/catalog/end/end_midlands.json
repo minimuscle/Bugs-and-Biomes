@@ -1,0 +1,7 @@
+{
+  "name": "biome.minecraft.end_midlands",
+  "description": "$(bugsandbiomes_count:catalog/end/end_midlands)",
+  "icon": "minecraft:chorus_fruit",
+  "parent": "bugsandbiomes:catalog/end",
+  "sortnum": 2
+}

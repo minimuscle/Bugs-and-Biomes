@@ -1,0 +1,6 @@
+{
+  "name": "biome.minecraft.beach",
+  "description": "$(bugsandbiomes_count:catalog/overworld/beach)",
+  "icon": "minecraft:sand",
+  "parent": "bugsandbiomes:catalog/overworld/waters_and_shores"
+}

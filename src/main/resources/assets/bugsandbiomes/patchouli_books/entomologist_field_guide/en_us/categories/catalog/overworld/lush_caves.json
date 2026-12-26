@@ -1,0 +1,6 @@
+{
+  "name": "biome.minecraft.lush_caves",
+  "description": "$(bugsandbiomes_count:catalog/overworld/lush_caves)",
+  "icon": "minecraft:azalea",
+  "parent": "bugsandbiomes:catalog/overworld/caves_and_void"
+}

@@ -1,0 +1,10 @@
+{
+  "type": "patchouli:shapeless_book_recipe",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:book"
+    }
+  ],
+  "book": "bugsandbiomes:entomologist_field_guide"
+}

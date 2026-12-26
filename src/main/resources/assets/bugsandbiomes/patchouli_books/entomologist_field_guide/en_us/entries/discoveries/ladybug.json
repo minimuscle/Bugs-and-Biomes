@@ -1,0 +1,13 @@
+{
+  "name": "item.bugsandbiomes.ladybug",
+  "category": "bugsandbiomes:catalog/overworld/plains",
+  "icon": "bugsandbiomes:ladybug",
+  "advancement": "bugsandbiomes:discoveries/ladybug",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "bugsandbiomes:ladybug",
+      "text": "$(bold)Habitat$()$(br)Plains$(br2)A small beetle with spotted red wing covers. Look low to the ground and watch for short flights."
+    }
+  ]
+}

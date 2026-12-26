@@ -1,0 +1,6 @@
+{
+  "name": "biome.minecraft.forest",
+  "description": "$(bugsandbiomes_count:catalog/overworld/forest)",
+  "icon": "minecraft:oak_sapling",
+  "parent": "bugsandbiomes:catalog/overworld/woodlands"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "item.bugsandbiomes.giant_purple_emperor",
+  "category": "bugsandbiomes:catalog/overworld/dark_forest",
+  "icon": "bugsandbiomes:giant_purple_emperor",
+  "advancement": "bugsandbiomes:discoveries/giant_purple_emperor",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "bugsandbiomes:giant_purple_emperor",
+      "text": "$(bold)Habitat$()$(br)Dark Forest and Forest$(br2)Violet patches, pale spots and a small red hindwing mark identify this woodland butterfly."
+    }
+  ]
+}

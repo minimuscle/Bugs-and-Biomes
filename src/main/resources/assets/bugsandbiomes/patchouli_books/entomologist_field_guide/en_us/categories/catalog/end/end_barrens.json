@@ -1,0 +1,7 @@
+{
+  "name": "biome.minecraft.end_barrens",
+  "description": "$(bugsandbiomes_count:catalog/end/end_barrens)",
+  "icon": "minecraft:end_stone",
+  "parent": "bugsandbiomes:catalog/end",
+  "sortnum": 4
+}

@@ -1,0 +1,13 @@
+{
+  "name": "item.bugsandbiomes.monarch_butterfly",
+  "category": "bugsandbiomes:catalog/overworld/plains",
+  "icon": "bugsandbiomes:monarch_butterfly",
+  "advancement": "bugsandbiomes:discoveries/monarch_butterfly",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "bugsandbiomes:monarch_butterfly",
+      "text": "$(bold)Habitat$()$(br)Plains$(br2)An orange butterfly with dark wing veins. Watch for it fluttering over the grass."
+    }
+  ]
+}

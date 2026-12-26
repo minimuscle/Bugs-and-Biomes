@@ -1,0 +1,6 @@
+{
+  "name": "biome.minecraft.cold_ocean",
+  "description": "$(bugsandbiomes_count:catalog/overworld/cold_ocean)",
+  "icon": "minecraft:cod",
+  "parent": "bugsandbiomes:catalog/overworld/waters_and_shores"
+}

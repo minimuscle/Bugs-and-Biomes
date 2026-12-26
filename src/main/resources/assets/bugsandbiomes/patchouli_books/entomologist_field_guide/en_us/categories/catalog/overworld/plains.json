@@ -1,0 +1,7 @@
+{
+  "name": "biome.minecraft.plains",
+  "description": "$(bugsandbiomes_count:catalog/overworld/plains)$(br2)Sweep your net at a bug to reveal its entry.",
+  "icon": "minecraft:grass_block",
+  "parent": "bugsandbiomes:catalog/overworld",
+  "sortnum": 0
+}

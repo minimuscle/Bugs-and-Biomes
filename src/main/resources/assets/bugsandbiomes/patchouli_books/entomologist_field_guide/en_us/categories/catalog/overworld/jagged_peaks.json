@@ -1,0 +1,6 @@
+{
+  "name": "biome.minecraft.jagged_peaks",
+  "description": "$(bugsandbiomes_count:catalog/overworld/jagged_peaks)",
+  "icon": "minecraft:calcite",
+  "parent": "bugsandbiomes:catalog/overworld/mountains"
+}

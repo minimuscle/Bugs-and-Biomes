@@ -1,0 +1,6 @@
+{
+  "name": "biome.minecraft.snowy_plains",
+  "description": "$(bugsandbiomes_count:catalog/overworld/snowy_plains)",
+  "icon": "minecraft:snow_block",
+  "parent": "bugsandbiomes:catalog/overworld/fields_and_wetlands"
+}

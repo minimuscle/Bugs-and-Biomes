@@ -1,0 +1,6 @@
+{
+  "name": "biome.minecraft.the_void",
+  "description": "$(bugsandbiomes_count:catalog/overworld/the_void)",
+  "icon": "minecraft:black_stained_glass",
+  "parent": "bugsandbiomes:catalog/overworld/caves_and_void"
+}

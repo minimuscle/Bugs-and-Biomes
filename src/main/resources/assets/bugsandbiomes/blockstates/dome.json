@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=south": { "model": "bugsandbiomes:block/dome" },
+    "facing=west": { "model": "bugsandbiomes:block/dome", "y": 90 },
+    "facing=north": { "model": "bugsandbiomes:block/dome", "y": 180 },
+    "facing=east": { "model": "bugsandbiomes:block/dome", "y": 270 }
+  }
+}

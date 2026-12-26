@@ -1,0 +1,6 @@
+{
+  "name": "biome.minecraft.grove",
+  "description": "$(bugsandbiomes_count:catalog/overworld/grove)",
+  "icon": "minecraft:spruce_leaves",
+  "parent": "bugsandbiomes:catalog/overworld/mountains"
+}

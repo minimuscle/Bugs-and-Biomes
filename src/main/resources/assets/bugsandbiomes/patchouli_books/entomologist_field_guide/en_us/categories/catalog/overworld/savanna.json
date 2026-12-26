@@ -1,0 +1,6 @@
+{
+  "name": "biome.minecraft.savanna",
+  "description": "$(bugsandbiomes_count:catalog/overworld/savanna)",
+  "icon": "minecraft:acacia_sapling",
+  "parent": "bugsandbiomes:catalog/overworld/drylands"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "biome.minecraft.deep_frozen_ocean",
+  "description": "$(bugsandbiomes_count:catalog/overworld/deep_frozen_ocean)",
+  "icon": "minecraft:blue_ice",
+  "parent": "bugsandbiomes:catalog/overworld/waters_and_shores"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "biome.minecraft.basalt_deltas",
+  "description": "$(bugsandbiomes_count:catalog/nether/basalt_deltas)",
+  "icon": "minecraft:basalt",
+  "parent": "bugsandbiomes:catalog/nether",
+  "sortnum": 4
+}

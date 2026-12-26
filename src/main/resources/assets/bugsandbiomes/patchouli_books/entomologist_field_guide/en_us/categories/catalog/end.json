@@ -1,0 +1,6 @@
+{
+  "name": "End",
+  "description": "$(bugsandbiomes_count:catalog/end)$(br2)Choose an End biome to browse its discoveries.",
+  "icon": "minecraft:end_stone",
+  "sortnum": 4
+}

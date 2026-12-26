@@ -1,0 +1,6 @@
+{
+  "name": "biome.minecraft.flower_forest",
+  "description": "$(bugsandbiomes_count:catalog/overworld/flower_forest)",
+  "icon": "minecraft:peony",
+  "parent": "bugsandbiomes:catalog/overworld/woodlands"
+}

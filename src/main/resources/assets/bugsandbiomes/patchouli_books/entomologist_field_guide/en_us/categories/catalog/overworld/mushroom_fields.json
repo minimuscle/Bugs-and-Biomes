@@ -1,0 +1,6 @@
+{
+  "name": "biome.minecraft.mushroom_fields",
+  "description": "$(bugsandbiomes_count:catalog/overworld/mushroom_fields)",
+  "icon": "minecraft:mycelium",
+  "parent": "bugsandbiomes:catalog/overworld/fields_and_wetlands"
+}

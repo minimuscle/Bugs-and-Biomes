@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "bugsandbiomes",
+  "version": "${version}",
+  "name": "Bugs and Biomes",
+  "description": "Become an Entomologist. Explore Minecraft’s biomes in search of bugs, study them in their natural habitats, and fill out your Entomologist Field Guide one discovery at a time.",
+  "icon": "assets/bugsandbiomes/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["bugsandbiomes.BugsAndBiomes"],
+    "client": ["bugsandbiomes.client.BugsAndBiomesClient"]
+  },
+  "mixins": ["bugsandbiomes.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": ">=0.92.6",
+    "patchouli": ">=1.20.1-85-FABRIC"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "bugsandbiomes.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "client.MinecraftClientMixin",
+    "client.HeldItemRendererMixin",
+    "client.FieldGuideCategoryMixin",
+    "client.FieldGuideEntryMixin",
+    "client.FieldGuideEntryButtonMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "biome.minecraft.lukewarm_ocean",
+  "description": "$(bugsandbiomes_count:catalog/overworld/lukewarm_ocean)",
+  "icon": "minecraft:seagrass",
+  "parent": "bugsandbiomes:catalog/overworld/waters_and_shores"
+}

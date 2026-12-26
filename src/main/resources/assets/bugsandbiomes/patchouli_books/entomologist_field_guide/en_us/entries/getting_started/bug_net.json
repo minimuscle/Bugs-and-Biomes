@@ -1,0 +1,16 @@
+{
+  "name": "item.bugsandbiomes.bug_net",
+  "category": "bugsandbiomes:getting_started",
+  "icon": "bugsandbiomes:bug_net",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bugsandbiomes:bug_net"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Your First Catch",
+      "text": "Hold the Bug Net in your main hand. Get close, aim at a bug, and swing with your attack key. Keep an inventory slot free for the catch.$(br2)Your guide records each species the first time you catch it. Use a caught bug on a block to release it."
+    }
+  ]
+}

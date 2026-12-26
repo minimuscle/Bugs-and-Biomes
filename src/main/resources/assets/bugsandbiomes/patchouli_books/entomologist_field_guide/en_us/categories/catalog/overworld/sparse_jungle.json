@@ -1,0 +1,6 @@
+{
+  "name": "biome.minecraft.sparse_jungle",
+  "description": "$(bugsandbiomes_count:catalog/overworld/sparse_jungle)",
+  "icon": "minecraft:jungle_leaves",
+  "parent": "bugsandbiomes:catalog/overworld/woodlands"
+}

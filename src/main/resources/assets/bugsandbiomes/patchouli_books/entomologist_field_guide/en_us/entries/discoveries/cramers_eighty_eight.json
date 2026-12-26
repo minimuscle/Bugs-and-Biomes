@@ -1,0 +1,13 @@
+{
+  "name": "item.bugsandbiomes.cramers_eighty_eight",
+  "category": "bugsandbiomes:catalog/overworld/sparse_jungle",
+  "icon": "bugsandbiomes:cramers_eighty_eight",
+  "advancement": "bugsandbiomes:discoveries/cramers_eighty_eight",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "bugsandbiomes:cramers_eighty_eight",
+      "text": "$(bold)Habitat$()$(br)Sparse Jungle and Bamboo Jungle$(br2)Its underside has a red forewing and a black-and-white pattern resembling 88."
+    }
+  ]
+}

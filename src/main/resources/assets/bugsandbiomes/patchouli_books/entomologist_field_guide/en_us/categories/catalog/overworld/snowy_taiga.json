@@ -1,0 +1,6 @@
+{
+  "name": "biome.minecraft.snowy_taiga",
+  "description": "$(bugsandbiomes_count:catalog/overworld/snowy_taiga)",
+  "icon": "minecraft:spruce_leaves",
+  "parent": "bugsandbiomes:catalog/overworld/woodlands"
+}

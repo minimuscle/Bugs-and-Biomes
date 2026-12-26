@@ -1,0 +1,6 @@
+{
+  "name": "biome.minecraft.deep_lukewarm_ocean",
+  "description": "$(bugsandbiomes_count:catalog/overworld/deep_lukewarm_ocean)",
+  "icon": "minecraft:nautilus_shell",
+  "parent": "bugsandbiomes:catalog/overworld/waters_and_shores"
+}

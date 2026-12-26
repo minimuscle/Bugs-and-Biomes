@@ -1,0 +1,6 @@
+{
+  "name": "biome.minecraft.meadow",
+  "description": "$(bugsandbiomes_count:catalog/overworld/meadow)",
+  "icon": "minecraft:cornflower",
+  "parent": "bugsandbiomes:catalog/overworld/fields_and_wetlands"
+}

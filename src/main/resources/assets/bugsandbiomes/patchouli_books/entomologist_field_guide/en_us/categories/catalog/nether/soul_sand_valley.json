@@ -1,0 +1,7 @@
+{
+  "name": "biome.minecraft.soul_sand_valley",
+  "description": "$(bugsandbiomes_count:catalog/nether/soul_sand_valley)",
+  "icon": "minecraft:soul_sand",
+  "parent": "bugsandbiomes:catalog/nether",
+  "sortnum": 1
+}

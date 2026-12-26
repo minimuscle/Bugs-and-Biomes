@@ -1,0 +1,6 @@
+{
+  "name": "biome.minecraft.desert",
+  "description": "$(bugsandbiomes_count:catalog/overworld/desert)",
+  "icon": "minecraft:cactus",
+  "parent": "bugsandbiomes:catalog/overworld/drylands"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "biome.minecraft.eroded_badlands",
+  "description": "$(bugsandbiomes_count:catalog/overworld/eroded_badlands)",
+  "icon": "minecraft:orange_terracotta",
+  "parent": "bugsandbiomes:catalog/overworld/drylands"
+}

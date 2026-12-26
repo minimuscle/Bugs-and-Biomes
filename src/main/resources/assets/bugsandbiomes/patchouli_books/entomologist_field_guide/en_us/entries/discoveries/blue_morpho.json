@@ -1,0 +1,13 @@
+{
+  "name": "item.bugsandbiomes.blue_morpho",
+  "category": "bugsandbiomes:catalog/overworld/jungle",
+  "icon": "bugsandbiomes:blue_morpho",
+  "advancement": "bugsandbiomes:discoveries/blue_morpho",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "bugsandbiomes:blue_morpho",
+      "text": "$(bold)Habitat$()$(br)Jungle$(br2)Shimmering blue upper wings and brown undersides with large eyespots."
+    }
+  ]
+}

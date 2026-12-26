@@ -1,0 +1,7 @@
+{
+  "name": "biome.minecraft.end_highlands",
+  "description": "$(bugsandbiomes_count:catalog/end/end_highlands)",
+  "icon": "minecraft:chorus_flower",
+  "parent": "bugsandbiomes:catalog/end",
+  "sortnum": 1
+}

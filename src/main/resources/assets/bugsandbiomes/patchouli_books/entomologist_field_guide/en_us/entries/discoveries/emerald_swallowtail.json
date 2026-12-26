@@ -1,0 +1,13 @@
+{
+  "name": "item.bugsandbiomes.emerald_swallowtail",
+  "category": "bugsandbiomes:catalog/overworld/jungle",
+  "icon": "bugsandbiomes:emerald_swallowtail",
+  "advancement": "bugsandbiomes:discoveries/emerald_swallowtail",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "bugsandbiomes:emerald_swallowtail",
+      "text": "$(bold)Habitat$()$(br)Jungle and Bamboo Jungle$(br2)Bright emerald bands run across the dark wings and short tails."
+    }
+  ]
+}

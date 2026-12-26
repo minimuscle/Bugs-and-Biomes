@@ -1,0 +1,12 @@
+{
+  "name": "Enclosures",
+  "category": "bugsandbiomes:items",
+  "icon": "minecraft:oak_fence",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Enclosures",
+      "text": "Enclosures will house bugs for observation. Check back here for recipes and care instructions as they become available."
+    }
+  ]
+}

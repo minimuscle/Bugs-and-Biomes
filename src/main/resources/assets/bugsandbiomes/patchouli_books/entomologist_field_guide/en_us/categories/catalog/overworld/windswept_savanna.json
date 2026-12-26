@@ -1,0 +1,6 @@
+{
+  "name": "biome.minecraft.windswept_savanna",
+  "description": "$(bugsandbiomes_count:catalog/overworld/windswept_savanna)",
+  "icon": "minecraft:acacia_leaves",
+  "parent": "bugsandbiomes:catalog/overworld/drylands"
+}
