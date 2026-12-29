@@ -1,7 +1,0 @@
-{
-  "name": "Drylands",
-  "description": "$(bugsandbiomes_count:catalog/overworld/drylands)$(br2)Choose a biome to browse its discoveries.",
-  "icon": "minecraft:cactus",
-  "parent": "bugsandbiomes:catalog/overworld",
-  "sortnum": 4
-}

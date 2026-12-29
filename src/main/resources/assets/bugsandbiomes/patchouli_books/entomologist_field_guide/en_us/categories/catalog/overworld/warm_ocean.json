@@ -1,6 +1,0 @@
-{
-  "name": "biome.minecraft.warm_ocean",
-  "description": "$(bugsandbiomes_count:catalog/overworld/warm_ocean)",
-  "icon": "minecraft:tube_coral",
-  "parent": "bugsandbiomes:catalog/overworld/waters_and_shores"
-}

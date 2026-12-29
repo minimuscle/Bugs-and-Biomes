@@ -1,7 +1,0 @@
-{
-  "name": "biome.minecraft.crimson_forest",
-  "description": "$(bugsandbiomes_count:catalog/nether/crimson_forest)",
-  "icon": "minecraft:crimson_fungus",
-  "parent": "bugsandbiomes:catalog/nether",
-  "sortnum": 2
-}

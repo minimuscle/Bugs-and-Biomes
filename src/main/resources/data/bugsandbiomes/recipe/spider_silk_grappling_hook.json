@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " II",
+    " SI",
+    "GA "
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "S": {
+      "item": "bugsandbiomes:silk_spinneret"
+    },
+    "G": {
+      "item": "bugsandbiomes:golden_silk"
+    },
+    "A": {
+      "item": "bugsandbiomes:adhesive_pads"
+    }
+  },
+  "result": {
+    "id": "bugsandbiomes:spider_silk_grappling_hook"
+  }
+}

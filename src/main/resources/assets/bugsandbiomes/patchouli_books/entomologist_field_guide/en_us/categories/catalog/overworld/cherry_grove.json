@@ -1,6 +1,0 @@
-{
-  "name": "biome.minecraft.cherry_grove",
-  "description": "$(bugsandbiomes_count:catalog/overworld/cherry_grove)",
-  "icon": "minecraft:cherry_sapling",
-  "parent": "bugsandbiomes:catalog/overworld/woodlands"
-}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minecraft:paper"
+  },
+  "base": [
+    {
+      "item": "bugsandbiomes:diamond_dissection_scissors"
+    }
+  ],
+  "addition": {
+    "item": "minecraft:netherite_ingot"
+  },
+  "result": {
+    "id": "bugsandbiomes:netherite_dissection_scissors"
+  }
+}

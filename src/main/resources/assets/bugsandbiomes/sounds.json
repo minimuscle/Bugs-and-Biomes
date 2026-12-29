@@ -1,0 +1,132 @@
+{
+  "entity.bug.chirp": {
+    "subtitle": "subtitles.bugsandbiomes.chirp",
+    "sounds": [
+      {
+        "name": "bugsandbiomes:bug/chirp_1",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "bugsandbiomes:bug/chirp_2",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "entity.bug.trill": {
+    "subtitle": "subtitles.bugsandbiomes.trill",
+    "sounds": [
+      {
+        "name": "bugsandbiomes:bug/trill_1",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "bugsandbiomes:bug/trill_2",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "entity.bug.ticks": {
+    "subtitle": "subtitles.bugsandbiomes.ticks",
+    "sounds": [
+      {
+        "name": "bugsandbiomes:bug/ticks_1",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "bugsandbiomes:bug/ticks_2",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "entity.bug.chirr": {
+    "subtitle": "subtitles.bugsandbiomes.chirr",
+    "sounds": [
+      {
+        "name": "bugsandbiomes:bug/chirr_1",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "bugsandbiomes:bug/chirr_2",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "entity.bug.rasp": {
+    "subtitle": "subtitles.bugsandbiomes.rasp",
+    "sounds": [
+      {
+        "name": "bugsandbiomes:bug/rasp_1",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "bugsandbiomes:bug/rasp_2",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "entity.bug.cicada": {
+    "subtitle": "subtitles.bugsandbiomes.cicada",
+    "sounds": [
+      {
+        "name": "bugsandbiomes:bug/cicada_1",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "bugsandbiomes:bug/cicada_2",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "entity.bug.drone": {
+    "subtitle": "subtitles.bugsandbiomes.drone",
+    "sounds": [
+      {
+        "name": "bugsandbiomes:bug/drone_1",
+        "attenuation_distance": 9
+      },
+      {
+        "name": "bugsandbiomes:bug/drone_2",
+        "attenuation_distance": 9
+      }
+    ]
+  },
+  "entity.bug.buzz": {
+    "subtitle": "subtitles.bugsandbiomes.buzz",
+    "sounds": [
+      {
+        "name": "bugsandbiomes:bug/buzz_1",
+        "attenuation_distance": 9
+      },
+      {
+        "name": "bugsandbiomes:bug/buzz_2",
+        "attenuation_distance": 9
+      }
+    ]
+  },
+  "entity.bug.whir": {
+    "subtitle": "subtitles.bugsandbiomes.whir",
+    "sounds": [
+      {
+        "name": "bugsandbiomes:bug/whir_1",
+        "attenuation_distance": 9
+      },
+      {
+        "name": "bugsandbiomes:bug/whir_2",
+        "attenuation_distance": 9
+      }
+    ]
+  },
+  "entity.bug.hum": {
+    "subtitle": "subtitles.bugsandbiomes.hum",
+    "sounds": [
+      {
+        "name": "bugsandbiomes:bug/hum_1",
+        "attenuation_distance": 9
+      },
+      {
+        "name": "bugsandbiomes:bug/hum_2",
+        "attenuation_distance": 9
+      }
+    ]
+  }
+}

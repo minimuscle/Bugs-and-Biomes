@@ -3,60 +3,59 @@ package bugsandbiomes.client;
 import bugsandbiomes.BugsAndBiomes;
 import bugsandbiomes.screen.DomeScreenHandler;
 import com.mojang.blaze3d.systems.RenderSystem;
-import net.minecraft.client.gui.DrawContext;
-import net.minecraft.client.gui.screen.ingame.HandledScreen;
-import net.minecraft.client.render.DiffuseLighting;
-import net.minecraft.client.render.LightmapTextureManager;
-import net.minecraft.client.render.OverlayTexture;
-import net.minecraft.client.util.math.MatrixStack;
-import net.minecraft.entity.player.PlayerInventory;
-import net.minecraft.item.ItemStack;
-import net.minecraft.text.Text;
-import net.minecraft.util.Identifier;
-import net.minecraft.util.math.RotationAxis;
+import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
+import com.mojang.blaze3d.platform.Lighting;
+import net.minecraft.client.renderer.LightTexture;
+import net.minecraft.client.renderer.texture.OverlayTexture;
+import com.mojang.blaze3d.vertex.PoseStack;
+import net.minecraft.world.entity.player.Inventory;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceLocation;
+import com.mojang.math.Axis;
 
-public final class DomeScreen extends HandledScreen<DomeScreenHandler> {
-    private static final Identifier TEXTURE = BugsAndBiomes.id("textures/gui/dome.png");
+public final class DomeScreen extends AbstractContainerScreen<DomeScreenHandler> {
+    private static final ResourceLocation TEXTURE = BugsAndBiomes.id("textures/gui/dome.png");
     private DomeDisplay display;
 
-    public DomeScreen(DomeScreenHandler handler, PlayerInventory inventory, Text title) {
-        super(handler, inventory, title);
+    public DomeScreen(DomeScreenHandler handler, Inventory container, Component title) {
+        super(handler, container, title);
     }
 
     @Override
     protected void init() {
         super.init();
-        display = new DomeDisplay(client.getEntityModelLoader()::getModelPart);
+        display = new DomeDisplay(minecraft.getEntityModels()::bakeLayer);
     }
 
     @Override
-    protected void drawBackground(DrawContext context, float delta, int mouseX, int mouseY) {
-        context.drawTexture(TEXTURE, x, y, 0, 0, backgroundWidth, backgroundHeight);
-        ItemStack bug = handler.getSlot(0).getStack();
+    protected void renderBg(GuiGraphics context, float delta, int mouseX, int mouseY) {
+        context.blit(TEXTURE, leftPos, topPos, 0, 0, imageWidth, imageHeight);
+        ItemStack bug = menu.getSlot(0).getItem();
         if (!bug.isEmpty()) {
-            context.draw();
-            MatrixStack matrices = context.getMatrices();
-            matrices.push();
-            matrices.translate(x + 135, y + 60, 50);
+            context.flush();
+            PoseStack matrices = context.pose();
+            matrices.pushPose();
+            matrices.translate(leftPos + 135, topPos + 60, 50);
             matrices.scale(66, -66, 66);
-            matrices.multiply(RotationAxis.POSITIVE_X.rotationDegrees(40));
-            matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(8));
+            matrices.mulPose(Axis.XP.rotationDegrees(40));
+            matrices.mulPose(Axis.YP.rotationDegrees(8));
             // Keep depth testing enabled so the wing markings draw over the solid wing geometry.
             RenderSystem.enableDepthTest();
-            DiffuseLighting.method_34742();
-            display.render(bug, matrices, context.getVertexConsumers(),
-                    LightmapTextureManager.MAX_LIGHT_COORDINATE, OverlayTexture.DEFAULT_UV,
+            Lighting.setupForEntityInInventory();
+            display.render(bug, matrices, context.bufferSource(),
+                    LightTexture.FULL_BRIGHT, OverlayTexture.NO_OVERLAY,
                     DomeDisplay.View.PREVIEW);
-            context.getVertexConsumers().draw();
-            matrices.pop();
-            DiffuseLighting.enableGuiDepthLighting();
+            context.flush();
+            matrices.popPose();
+            Lighting.setupFor3DItems();
         }
     }
 
     @Override
-    public void render(DrawContext context, int mouseX, int mouseY, float delta) {
-        renderBackground(context);
+    public void render(GuiGraphics context, int mouseX, int mouseY, float delta) {
         super.render(context, mouseX, mouseY, delta);
-        drawMouseoverTooltip(context, mouseX, mouseY);
+        renderTooltip(context, mouseX, mouseY);
     }
 }

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minecraft:paper"
+  },
+  "base": [
+    {
+      "item": "bugsandbiomes:iron_scalpel"
+    },
+    {
+      "item": "bugsandbiomes:gold_scalpel"
+    }
+  ],
+  "addition": {
+    "item": "minecraft:diamond"
+  },
+  "result": {
+    "id": "bugsandbiomes:diamond_scalpel"
+  }
+}

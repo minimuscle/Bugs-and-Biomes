@@ -1,7 +1,0 @@
-{
-  "name": "biome.minecraft.the_end",
-  "description": "$(bugsandbiomes_count:catalog/end/the_end)",
-  "icon": "minecraft:end_stone",
-  "parent": "bugsandbiomes:catalog/end",
-  "sortnum": 0
-}

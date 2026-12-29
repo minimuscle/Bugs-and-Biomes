@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "decorations",
+  "pattern": ["GGG", "GFG", "PPP"],
+  "key": {
+    "F": { "item": "minecraft:flower_pot" },
+    "G": { "item": "minecraft:glass" },
+    "P": { "tag": "minecraft:planks" }
+  },
+  "result": { "id": "bugsandbiomes:breeding_terrarium" }
+}

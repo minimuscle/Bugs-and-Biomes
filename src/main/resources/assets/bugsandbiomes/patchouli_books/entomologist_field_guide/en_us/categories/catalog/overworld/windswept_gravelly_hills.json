@@ -1,6 +1,0 @@
-{
-  "name": "biome.minecraft.windswept_gravelly_hills",
-  "description": "$(bugsandbiomes_count:catalog/overworld/windswept_gravelly_hills)",
-  "icon": "minecraft:gravel",
-  "parent": "bugsandbiomes:catalog/overworld/mountains"
-}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bugsandbiomes:item/deaths_head_hawk_moth"
+  }
+}

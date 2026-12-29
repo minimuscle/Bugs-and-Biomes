@@ -1,0 +1,7 @@
+{
+  "criteria": {
+    "caught": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

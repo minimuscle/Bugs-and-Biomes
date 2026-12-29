@@ -1,6 +1,0 @@
-{
-  "name": "biome.minecraft.swamp",
-  "description": "$(bugsandbiomes_count:catalog/overworld/swamp)",
-  "icon": "minecraft:lily_pad",
-  "parent": "bugsandbiomes:catalog/overworld/fields_and_wetlands"
-}

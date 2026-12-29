@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "bugsandbiomes:golden_silk"
+    },
+    {
+      "item": "bugsandbiomes:scent_gland"
+    },
+    {
+      "item": "bugsandbiomes:silk"
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    }
+  ],
+  "result": {
+    "id": "bugsandbiomes:stalker_trait"
+  }
+}

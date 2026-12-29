@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": ["minecraft:bamboo"] }] }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": { "recipe": "bugsandbiomes:miniature_insect_hotel" }
+    }
+  },
+  "requirements": [["has_bamboo", "has_the_recipe"]],
+  "rewards": { "recipes": ["bugsandbiomes:miniature_insect_hotel"] }
+}

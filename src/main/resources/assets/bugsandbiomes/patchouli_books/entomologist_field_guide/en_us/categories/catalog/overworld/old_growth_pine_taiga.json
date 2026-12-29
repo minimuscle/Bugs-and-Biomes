@@ -1,6 +1,0 @@
-{
-  "name": "biome.minecraft.old_growth_pine_taiga",
-  "description": "$(bugsandbiomes_count:catalog/overworld/old_growth_pine_taiga)",
-  "icon": "minecraft:podzol",
-  "parent": "bugsandbiomes:catalog/overworld/woodlands"
-}

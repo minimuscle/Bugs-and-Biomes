@@ -1,6 +1,0 @@
-{
-  "name": "biome.minecraft.savanna_plateau",
-  "description": "$(bugsandbiomes_count:catalog/overworld/savanna_plateau)",
-  "icon": "minecraft:acacia_log",
-  "parent": "bugsandbiomes:catalog/overworld/drylands"
-}

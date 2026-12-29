@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "bugsandbiomes:wing_membrane"
+    },
+    {
+      "item": "bugsandbiomes:prismatic_scales"
+    },
+    {
+      "item": "bugsandbiomes:silk"
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    }
+  ],
+  "result": {
+    "id": "bugsandbiomes:gliding_trait"
+  }
+}

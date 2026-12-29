@@ -1,22 +1,29 @@
 package bugsandbiomes.item;
 
-import net.minecraft.entity.EntityType;
-import net.minecraft.entity.SpawnReason;
-import net.minecraft.entity.mob.MobEntity;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.item.Item;
-import net.minecraft.item.ItemUsageContext;
-import net.minecraft.server.world.ServerWorld;
-import net.minecraft.util.ActionResult;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.Direction;
-import net.minecraft.world.event.GameEvent;
+import bugsandbiomes.SpeciesProfile;
+import net.minecraft.network.chat.Component;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.TooltipFlag;
+
+import java.util.List;
+
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.MobSpawnType;
+import net.minecraft.world.entity.Mob;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.context.UseOnContext;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.world.InteractionResult;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.world.level.gameevent.GameEvent;
 
 public final class BugItem extends Item {
-    private final EntityType<? extends MobEntity> bugType;
+    private final EntityType<? extends Mob> bugType;
 
-    public BugItem(EntityType<? extends MobEntity> bugType) {
-        super(new Settings().maxCount(1));
+    public BugItem(EntityType<? extends Mob> bugType) {
+        super(new Properties().stacksTo(1));
         this.bugType = bugType;
     }
 
@@ -24,35 +31,43 @@ public final class BugItem extends Item {
         return bugType == type;
     }
 
-    public EntityType<? extends MobEntity> bugType() {
+    public EntityType<? extends Mob> bugType() {
         return bugType;
     }
 
     @Override
-    public ActionResult useOnBlock(ItemUsageContext context) {
-        if (!(context.getWorld() instanceof ServerWorld world)) {
-            return ActionResult.SUCCESS;
+    public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> lines, TooltipFlag flag) {
+        lines.add(SpeciesProfile.of(bugType).rarityTooltip());
+    }
+
+    @Override
+    public InteractionResult useOn(UseOnContext context) {
+        if (!(context.getLevel() instanceof ServerLevel world)) {
+            return InteractionResult.SUCCESS;
         }
 
-        BlockPos clickedPos = context.getBlockPos();
-        Direction side = context.getSide();
+        BlockPos clickedPos = context.getClickedPos();
+        Direction side = context.getClickedFace();
         boolean hasCollision = !world.getBlockState(clickedPos).getCollisionShape(world, clickedPos).isEmpty();
-        BlockPos spawnPos = hasCollision ? clickedPos.offset(side) : clickedPos;
-        PlayerEntity player = context.getPlayer();
-        if (player != null && !world.canPlayerModifyAt(player, spawnPos)) {
-            return ActionResult.FAIL;
+        BlockPos spawnPos = hasCollision ? clickedPos.relative(side) : clickedPos;
+        Player player = context.getPlayer();
+        if (player != null && !world.mayInteract(player, spawnPos)) {
+            return InteractionResult.FAIL;
         }
 
-        MobEntity bug = bugType.create(world, null, null, spawnPos,
-                SpawnReason.TRIGGERED, true, hasCollision && side == Direction.UP);
-        if (bug == null || !world.isSpaceEmpty(bug) || !world.spawnEntity(bug)) {
-            return ActionResult.FAIL;
+        Mob bug = bugType.create(world, null, spawnPos,
+                MobSpawnType.TRIGGERED, true, hasCollision && side == Direction.UP);
+        if (bug == null || !world.noCollision(bug)) {
+            return InteractionResult.FAIL;
+        }
+        if (!bugsandbiomes.exhibit.Exhibits.get(world).release(world,bug,player)) {
+            return InteractionResult.FAIL;
         }
 
         if (player == null || !player.isCreative()) {
-            context.getStack().decrement(1);
+            context.getItemInHand().shrink(1);
         }
-        world.emitGameEvent(player, GameEvent.ENTITY_PLACE, bug.getBlockPos());
-        return ActionResult.CONSUME;
+        world.gameEvent(player, GameEvent.ENTITY_PLACE, bug.blockPosition());
+        return InteractionResult.CONSUME;
     }
 }

@@ -1,7 +1,0 @@
-{
-  "name": "biome.minecraft.warped_forest",
-  "description": "$(bugsandbiomes_count:catalog/nether/warped_forest)",
-  "icon": "minecraft:warped_fungus",
-  "parent": "bugsandbiomes:catalog/nether",
-  "sortnum": 3
-}

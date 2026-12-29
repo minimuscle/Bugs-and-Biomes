@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minecraft:paper"
+  },
+  "base": [
+    {
+      "item": "bugsandbiomes:iron_probe"
+    },
+    {
+      "item": "bugsandbiomes:gold_probe"
+    }
+  ],
+  "addition": {
+    "item": "minecraft:diamond"
+  },
+  "result": {
+    "id": "bugsandbiomes:diamond_probe"
+  }
+}

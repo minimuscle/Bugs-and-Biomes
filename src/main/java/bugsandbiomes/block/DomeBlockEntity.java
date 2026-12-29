@@ -3,132 +3,133 @@ package bugsandbiomes.block;
 import bugsandbiomes.BugsAndBiomes;
 import bugsandbiomes.item.BugItem;
 import bugsandbiomes.screen.DomeScreenHandler;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.player.PlayerInventory;
-import net.minecraft.inventory.Inventories;
-import net.minecraft.inventory.Inventory;
-import net.minecraft.item.ItemStack;
-import net.minecraft.nbt.NbtCompound;
-import net.minecraft.network.listener.ClientPlayPacketListener;
-import net.minecraft.network.packet.Packet;
-import net.minecraft.network.packet.s2c.play.BlockEntityUpdateS2CPacket;
-import net.minecraft.screen.NamedScreenHandlerFactory;
-import net.minecraft.screen.ScreenHandler;
-import net.minecraft.server.world.ServerWorld;
-import net.minecraft.text.Text;
-import net.minecraft.util.collection.DefaultedList;
-import net.minecraft.util.math.BlockPos;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.player.Inventory;
+import net.minecraft.world.ContainerHelper;
+import net.minecraft.world.Container;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.network.protocol.game.ClientGamePacketListener;
+import net.minecraft.network.protocol.Packet;
+import net.minecraft.network.protocol.game.ClientboundBlockEntityDataPacket;
+import net.minecraft.world.MenuProvider;
+import net.minecraft.world.inventory.AbstractContainerMenu;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.network.chat.Component;
+import net.minecraft.core.NonNullList;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.HolderLookup;
 
-public final class DomeBlockEntity extends BlockEntity implements Inventory, NamedScreenHandlerFactory {
-    private final DefaultedList<ItemStack> items = DefaultedList.ofSize(1, ItemStack.EMPTY);
+public final class DomeBlockEntity extends BlockEntity implements Container, MenuProvider {
+    private final NonNullList<ItemStack> items = NonNullList.withSize(1, ItemStack.EMPTY);
 
     public DomeBlockEntity(BlockPos pos, BlockState state) {
-        super(BugsAndBiomes.DOME_ENTITY, pos, state);
+        super(BugsAndBiomes.DOME_ENTITY.get(), pos, state);
     }
 
     @Override
-    public int size() {
+    public int getContainerSize() {
         return items.size();
     }
 
     @Override
     public boolean isEmpty() {
-        return getStack(0).isEmpty();
+        return getItem(0).isEmpty();
     }
 
     @Override
-    public ItemStack getStack(int slot) {
+    public ItemStack getItem(int slot) {
         return items.get(slot);
     }
 
     @Override
-    public ItemStack removeStack(int slot, int amount) {
-        ItemStack removed = Inventories.splitStack(items, slot, amount);
+    public ItemStack removeItem(int slot, int amount) {
+        ItemStack removed = ContainerHelper.removeItem(items, slot, amount);
         if (!removed.isEmpty()) {
-            markDirty();
+            setChanged();
         }
         return removed;
     }
 
     @Override
-    public ItemStack removeStack(int slot) {
-        ItemStack removed = Inventories.removeStack(items, slot);
+    public ItemStack removeItemNoUpdate(int slot) {
+        ItemStack removed = ContainerHelper.takeItem(items, slot);
         if (!removed.isEmpty()) {
-            markDirty();
+            setChanged();
         }
         return removed;
     }
 
     @Override
-    public void setStack(int slot, ItemStack stack) {
-        if (stack.isEmpty() || isValid(slot, stack)) {
+    public void setItem(int slot, ItemStack stack) {
+        if (stack.isEmpty() || canPlaceItem(slot, stack)) {
             items.set(slot, stack.getCount() > 1 ? stack.copyWithCount(1) : stack);
-            markDirty();
+            setChanged();
         }
     }
 
     @Override
-    public int getMaxCountPerStack() {
+    public int getMaxStackSize() {
         return 1;
     }
 
     @Override
-    public boolean isValid(int slot, ItemStack stack) {
+    public boolean canPlaceItem(int slot, ItemStack stack) {
         return slot == 0 && stack.getItem() instanceof BugItem;
     }
 
     @Override
-    public boolean canPlayerUse(PlayerEntity player) {
-        return Inventory.canPlayerUse(this, player);
+    public boolean stillValid(Player player) {
+        return Container.stillValidBlockEntity(this, player);
     }
 
     @Override
-    public void clear() {
-        removeStack(0);
+    public void clearContent() {
+        removeItemNoUpdate(0);
     }
 
     @Override
-    public void markDirty() {
-        super.markDirty();
-        if (world instanceof ServerWorld serverWorld) {
-            serverWorld.getChunkManager().markForUpdate(pos);
+    public void setChanged() {
+        super.setChanged();
+        if (level instanceof ServerLevel serverWorld) {
+            serverWorld.getChunkSource().blockChanged(worldPosition);
         }
     }
 
     @Override
-    protected void writeNbt(NbtCompound nbt) {
-        super.writeNbt(nbt);
-        Inventories.writeNbt(nbt, items);
+    protected void saveAdditional(CompoundTag nbt, HolderLookup.Provider registries) {
+        super.saveAdditional(nbt, registries);
+        ContainerHelper.saveAllItems(nbt, items, registries);
     }
 
     @Override
-    public void readNbt(NbtCompound nbt) {
-        super.readNbt(nbt);
+    public void loadAdditional(CompoundTag nbt, HolderLookup.Provider registries) {
+        super.loadAdditional(nbt, registries);
         items.clear();
-        Inventories.readNbt(nbt, items);
-        ItemStack stack = getStack(0);
-        items.set(0, isValid(0, stack) ? stack.copyWithCount(1) : ItemStack.EMPTY);
+        ContainerHelper.loadAllItems(nbt, items, registries);
+        ItemStack stack = getItem(0);
+        items.set(0, canPlaceItem(0, stack) ? stack.copyWithCount(1) : ItemStack.EMPTY);
     }
 
     @Override
-    public NbtCompound toInitialChunkDataNbt() {
-        return createNbt();
+    public CompoundTag getUpdateTag(HolderLookup.Provider registries) {
+        return saveWithoutMetadata(registries);
     }
 
     @Override
-    public Packet<ClientPlayPacketListener> toUpdatePacket() {
-        return BlockEntityUpdateS2CPacket.create(this);
+    public Packet<ClientGamePacketListener> getUpdatePacket() {
+        return ClientboundBlockEntityDataPacket.create(this);
     }
 
     @Override
-    public Text getDisplayName() {
-        return getCachedState().getBlock().getName();
+    public Component getDisplayName() {
+        return getBlockState().getBlock().getName();
     }
 
     @Override
-    public ScreenHandler createMenu(int syncId, PlayerInventory playerInventory, PlayerEntity player) {
+    public AbstractContainerMenu createMenu(int syncId, Inventory playerInventory, Player player) {
         return new DomeScreenHandler(syncId, playerInventory, this);
     }
 }

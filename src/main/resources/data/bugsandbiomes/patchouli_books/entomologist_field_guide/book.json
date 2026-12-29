@@ -1,9 +1,0 @@
-{
-  "name": "Entomologist Field Guide",
-  "landing_text": "$(bugsandbiomes_count:all)$(br2)Catch bugs with a Bug Net to fill in your field guide. Browse by dimension and biome to see what you have left to discover.",
-  "subtitle": "Bugs and Biomes",
-  "creative_tab": "bugsandbiomes:main",
-  "use_resource_pack": true,
-  "i18n": true,
-  "show_progress": false
-}

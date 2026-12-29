@@ -1,27 +1,27 @@
 package bugsandbiomes.client;
 
 import bugsandbiomes.BugsAndBiomes;
-import bugsandbiomes.entity.LadybugEntity;
-import net.minecraft.client.render.entity.EntityRendererFactory;
-import net.minecraft.client.render.entity.MobEntityRenderer;
-import net.minecraft.client.util.math.MatrixStack;
-import net.minecraft.util.Identifier;
+import bugsandbiomes.entity.BeetleEntity;
+import net.minecraft.client.renderer.entity.EntityRendererProvider;
+import net.minecraft.client.renderer.entity.MobRenderer;
+import com.mojang.blaze3d.vertex.PoseStack;
+import net.minecraft.resources.ResourceLocation;
 
-public final class LadybugRenderer extends MobEntityRenderer<LadybugEntity, LadybugModel> {
-    private static final Identifier TEXTURE = BugsAndBiomes.id("textures/entity/ladybug.png");
+public final class LadybugRenderer extends MobRenderer<BeetleEntity, LadybugModel> {
+    private static final ResourceLocation TEXTURE = BugsAndBiomes.id("textures/entity/ladybug.png");
 
-    public LadybugRenderer(EntityRendererFactory.Context context) {
-        super(context, new LadybugModel(context.getPart(LadybugModel.LAYER)), 0.2f * BugsAndBiomes.SMALL_BUG_SCALE);
+    public LadybugRenderer(EntityRendererProvider.Context context) {
+        super(context, new LadybugModel(context.bakeLayer(LadybugModel.LAYER)), 0.2f * BugsAndBiomes.SMALL_BUG_SCALE);
     }
 
     @Override
-    protected void scale(LadybugEntity entity, MatrixStack matrices, float tickDelta) {
+    protected void scale(BeetleEntity entity, PoseStack matrices, float tickDelta) {
         float size = BugsAndBiomes.SMALL_BUG_SCALE;
         matrices.scale(size, size, size);
     }
 
     @Override
-    public Identifier getTexture(LadybugEntity entity) {
+    public ResourceLocation getTextureLocation(BeetleEntity entity) {
         return TEXTURE;
     }
 }

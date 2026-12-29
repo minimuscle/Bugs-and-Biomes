@@ -1,6 +1,0 @@
-{
-  "name": "biome.minecraft.stony_shore",
-  "description": "$(bugsandbiomes_count:catalog/overworld/stony_shore)",
-  "icon": "minecraft:cobblestone",
-  "parent": "bugsandbiomes:catalog/overworld/waters_and_shores"
-}

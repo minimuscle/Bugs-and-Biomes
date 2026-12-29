@@ -1,6 +1,0 @@
-{
-  "name": "biome.minecraft.stony_peaks",
-  "description": "$(bugsandbiomes_count:catalog/overworld/stony_peaks)",
-  "icon": "minecraft:stone",
-  "parent": "bugsandbiomes:catalog/overworld/mountains"
-}

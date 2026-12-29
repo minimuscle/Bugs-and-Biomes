@@ -1,6 +1,0 @@
-{
-  "name": "biome.minecraft.wooded_badlands",
-  "description": "$(bugsandbiomes_count:catalog/overworld/wooded_badlands)",
-  "icon": "minecraft:coarse_dirt",
-  "parent": "bugsandbiomes:catalog/overworld/drylands"
-}

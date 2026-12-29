@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "bugsandbiomes:adhesive_pads"
+    },
+    {
+      "item": "bugsandbiomes:shell_rings"
+    },
+    {
+      "item": "bugsandbiomes:silk"
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    }
+  ],
+  "result": {
+    "id": "bugsandbiomes:sure_footed_trait"
+  }
+}

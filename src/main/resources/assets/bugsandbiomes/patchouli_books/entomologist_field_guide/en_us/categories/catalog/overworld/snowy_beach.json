@@ -1,6 +1,0 @@
-{
-  "name": "biome.minecraft.snowy_beach",
-  "description": "$(bugsandbiomes_count:catalog/overworld/snowy_beach)",
-  "icon": "minecraft:snowball",
-  "parent": "bugsandbiomes:catalog/overworld/waters_and_shores"
-}

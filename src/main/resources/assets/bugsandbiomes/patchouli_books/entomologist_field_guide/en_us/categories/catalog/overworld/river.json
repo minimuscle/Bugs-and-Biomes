@@ -1,6 +1,0 @@
-{
-  "name": "biome.minecraft.river",
-  "description": "$(bugsandbiomes_count:catalog/overworld/river)",
-  "icon": "minecraft:clay_ball",
-  "parent": "bugsandbiomes:catalog/overworld/waters_and_shores"
-}

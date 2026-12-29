@@ -1,39 +1,46 @@
 plugins {
-    id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+    id 'net.neoforged.moddev' version '2.0.151'
 }
 
 version = project.mod_version
 group = project.maven_group
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
+neoForge {
+    version = project.neo_version
+    runs {
+        client { client() }
+        server { server() }
+        configureEach { gameDirectory = file("run/neoforge") }
+    }
+    mods {
+        bugsandbiomes { sourceSet sourceSets.main }
+    }
+}
+
+processResources {
+    def modVersion = project.version.toString()
+    inputs.property 'version', modVersion
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand version: modVersion
+    }
+}
+
+// JEI discovers the optional client plugin. Never package JEI or require it at runtime.
 repositories {
     maven {
         url = 'https://maven.blamejared.com'
-        content { includeGroup 'vazkii.patchouli' }
+        content { includeGroup 'mezz.jei' }
     }
 }
 
 dependencies {
-    minecraft "com.mojang:minecraft:${project.minecraft_version}"
-    mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
-    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
-    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
-    modImplementation "vazkii.patchouli:Patchouli:${project.patchouli_version}"
-}
-
-processResources {
-    inputs.property 'version', project.version
-
-    filesMatching('fabric.mod.json') {
-        expand version: project.version
+    def jeiVersion = '19.76.1.484'
+    def localJei = file("run/neoforge/mods/jei-${minecraft_version}-neoforge-${jeiVersion}.jar")
+    if (localJei.exists()) {
+        compileOnly files(localJei)
+    } else {
+        compileOnly "mezz.jei:jei-${minecraft_version}-common-api:${jeiVersion}"
+        compileOnly "mezz.jei:jei-${minecraft_version}-neoforge-api:${jeiVersion}"
     }
-}
-
-tasks.withType(JavaCompile).configureEach {
-    options.release = 17
-    options.encoding = 'UTF-8'
-}
-
-java {
-    sourceCompatibility = JavaVersion.VERSION_17
-    targetCompatibility = JavaVersion.VERSION_17
 }

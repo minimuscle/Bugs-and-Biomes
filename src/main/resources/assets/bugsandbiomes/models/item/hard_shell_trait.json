@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bugsandbiomes:item/hard_shell_trait"
+  }
+}

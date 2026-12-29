@@ -1,6 +1,0 @@
-{
-  "name": "biome.minecraft.jungle",
-  "description": "$(bugsandbiomes_count:catalog/overworld/jungle)",
-  "icon": "minecraft:jungle_sapling",
-  "parent": "bugsandbiomes:catalog/overworld/woodlands"
-}

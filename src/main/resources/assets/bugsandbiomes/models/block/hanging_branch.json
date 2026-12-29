@@ -1,0 +1,139 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "moss_block": "minecraft:block/moss_block",
+    "spruce_log": "minecraft:block/spruce_log",
+    "stripped_oak_log": "minecraft:block/stripped_oak_log",
+    "particle": "#spruce_log"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        10,
+        6
+      ],
+      "to": [
+        16,
+        13,
+        10
+      ],
+      "faces": {
+        "up": {
+          "texture": "#spruce_log"
+        },
+        "down": {
+          "texture": "#spruce_log"
+        },
+        "west": {
+          "texture": "#spruce_log"
+        },
+        "east": {
+          "texture": "#spruce_log"
+        },
+        "north": {
+          "texture": "#spruce_log"
+        },
+        "south": {
+          "texture": "#spruce_log"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        13,
+        7
+      ],
+      "to": [
+        4,
+        16,
+        9
+      ],
+      "faces": {
+        "up": {
+          "texture": "#stripped_oak_log"
+        },
+        "down": {
+          "texture": "#stripped_oak_log"
+        },
+        "west": {
+          "texture": "#stripped_oak_log"
+        },
+        "east": {
+          "texture": "#stripped_oak_log"
+        },
+        "north": {
+          "texture": "#stripped_oak_log"
+        },
+        "south": {
+          "texture": "#stripped_oak_log"
+        }
+      }
+    },
+    {
+      "from": [
+        12,
+        13,
+        7
+      ],
+      "to": [
+        14,
+        16,
+        9
+      ],
+      "faces": {
+        "up": {
+          "texture": "#stripped_oak_log"
+        },
+        "down": {
+          "texture": "#stripped_oak_log"
+        },
+        "west": {
+          "texture": "#stripped_oak_log"
+        },
+        "east": {
+          "texture": "#stripped_oak_log"
+        },
+        "north": {
+          "texture": "#stripped_oak_log"
+        },
+        "south": {
+          "texture": "#stripped_oak_log"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        12,
+        5
+      ],
+      "to": [
+        9,
+        14,
+        8
+      ],
+      "faces": {
+        "up": {
+          "texture": "#moss_block"
+        },
+        "down": {
+          "texture": "#moss_block"
+        },
+        "west": {
+          "texture": "#moss_block"
+        },
+        "east": {
+          "texture": "#moss_block"
+        },
+        "north": {
+          "texture": "#moss_block"
+        },
+        "south": {
+          "texture": "#moss_block"
+        }
+      }
+    }
+  ]
+}

@@ -1,6 +1,0 @@
-{
-  "name": "biome.minecraft.taiga",
-  "description": "$(bugsandbiomes_count:catalog/overworld/taiga)",
-  "icon": "minecraft:spruce_sapling",
-  "parent": "bugsandbiomes:catalog/overworld/woodlands"
-}

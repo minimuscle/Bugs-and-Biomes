@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "bugsandbiomes:item/spider_silk_grappling_hook"
+  }
+}

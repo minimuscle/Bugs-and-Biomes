@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "bugsandbiomes:item/bombardier_beetle_cannon"
+  }
+}

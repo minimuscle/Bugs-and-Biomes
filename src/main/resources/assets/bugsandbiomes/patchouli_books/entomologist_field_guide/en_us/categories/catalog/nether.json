@@ -1,6 +1,0 @@
-{
-  "name": "Nether",
-  "description": "$(bugsandbiomes_count:catalog/nether)$(br2)Choose a Nether biome to browse its discoveries.",
-  "icon": "minecraft:netherrack",
-  "sortnum": 3
-}

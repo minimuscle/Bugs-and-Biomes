@@ -1,6 +1,0 @@
-{
-  "name": "biome.minecraft.mangrove_swamp",
-  "description": "$(bugsandbiomes_count:catalog/overworld/mangrove_swamp)",
-  "icon": "minecraft:mangrove_propagule",
-  "parent": "bugsandbiomes:catalog/overworld/fields_and_wetlands"
-}

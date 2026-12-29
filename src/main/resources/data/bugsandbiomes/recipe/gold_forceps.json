@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minecraft:paper"
+  },
+  "base": [
+    {
+      "item": "bugsandbiomes:copper_forceps"
+    }
+  ],
+  "addition": {
+    "item": "minecraft:gold_ingot"
+  },
+  "result": {
+    "id": "bugsandbiomes:gold_forceps"
+  }
+}

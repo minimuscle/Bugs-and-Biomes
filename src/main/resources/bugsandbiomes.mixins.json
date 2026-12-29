@@ -1,13 +1,12 @@
 {
   "required": true,
   "package": "bugsandbiomes.mixin",
-  "compatibilityLevel": "JAVA_17",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["VillagePoolAccess", "VillageCottageLimitMixin"],
   "client": [
+    "client.EntomologistPinMixin",
     "client.MinecraftClientMixin",
-    "client.HeldItemRendererMixin",
-    "client.FieldGuideCategoryMixin",
-    "client.FieldGuideEntryMixin",
-    "client.FieldGuideEntryButtonMixin"
+    "client.HeldItemRendererMixin"
   ],
   "injectors": {
     "defaultRequire": 1

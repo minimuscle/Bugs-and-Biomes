@@ -1,5 +1,6 @@
 {
   "parent": "minecraft:block/block",
+  "render_type": "minecraft:translucent",
   "ambientocclusion": false,
   "textures": {
     "particle": "minecraft:block/spruce_planks",

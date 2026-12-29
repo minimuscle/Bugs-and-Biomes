@@ -1,6 +1,0 @@
-{
-  "name": "biome.minecraft.frozen_ocean",
-  "description": "$(bugsandbiomes_count:catalog/overworld/frozen_ocean)",
-  "icon": "minecraft:packed_ice",
-  "parent": "bugsandbiomes:catalog/overworld/waters_and_shores"
-}

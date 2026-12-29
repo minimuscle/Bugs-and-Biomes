@@ -1,6 +1,0 @@
-{
-  "name": "biome.minecraft.ice_spikes",
-  "description": "$(bugsandbiomes_count:catalog/overworld/ice_spikes)",
-  "icon": "minecraft:packed_ice",
-  "parent": "bugsandbiomes:catalog/overworld/fields_and_wetlands"
-}

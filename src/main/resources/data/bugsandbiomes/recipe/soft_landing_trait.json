@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "bugsandbiomes:air_sac"
+    },
+    {
+      "item": "bugsandbiomes:iridescent_scales"
+    },
+    {
+      "item": "bugsandbiomes:silk"
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    }
+  ],
+  "result": {
+    "id": "bugsandbiomes:soft_landing_trait"
+  }
+}

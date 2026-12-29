@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " BW",
+    "BFB",
+    "SB "
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:bamboo"
+    },
+    "W": {
+      "item": "bugsandbiomes:locust_wing"
+    },
+    "F": {
+      "item": "bugsandbiomes:spring_fibre"
+    },
+    "S": {
+      "item": "bugsandbiomes:silk"
+    }
+  },
+  "result": {
+    "id": "bugsandbiomes:locust_flute"
+  }
+}

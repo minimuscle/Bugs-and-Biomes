@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "bugsandbiomes:reflective_hairs"
+    },
+    {
+      "item": "bugsandbiomes:wax_coating"
+    },
+    {
+      "item": "bugsandbiomes:silk"
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    }
+  ],
+  "result": {
+    "id": "bugsandbiomes:heat_guard_trait"
+  }
+}

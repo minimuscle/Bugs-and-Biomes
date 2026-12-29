@@ -1,6 +1,0 @@
-{
-  "name": "biome.minecraft.deep_ocean",
-  "description": "$(bugsandbiomes_count:catalog/overworld/deep_ocean)",
-  "icon": "minecraft:prismarine",
-  "parent": "bugsandbiomes:catalog/overworld/waters_and_shores"
-}

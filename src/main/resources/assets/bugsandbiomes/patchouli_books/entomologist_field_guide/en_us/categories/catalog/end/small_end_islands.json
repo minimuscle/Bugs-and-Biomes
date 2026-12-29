@@ -1,7 +1,0 @@
-{
-  "name": "biome.minecraft.small_end_islands",
-  "description": "$(bugsandbiomes_count:catalog/end/small_end_islands)",
-  "icon": "minecraft:end_stone_bricks",
-  "parent": "bugsandbiomes:catalog/end",
-  "sortnum": 3
-}

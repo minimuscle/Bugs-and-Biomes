@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bugsandbiomes:item/indian_red_scorpion"
+  }
+}

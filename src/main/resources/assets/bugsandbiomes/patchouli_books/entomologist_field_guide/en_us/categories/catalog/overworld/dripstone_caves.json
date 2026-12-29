@@ -1,6 +1,0 @@
-{
-  "name": "biome.minecraft.dripstone_caves",
-  "description": "$(bugsandbiomes_count:catalog/overworld/dripstone_caves)",
-  "icon": "minecraft:pointed_dripstone",
-  "parent": "bugsandbiomes:catalog/overworld/caves_and_void"
-}

@@ -1,6 +1,0 @@
-{
-  "name": "Overworld",
-  "description": "$(bugsandbiomes_count:catalog/overworld)$(br2)Choose Plains or browse the other biomes by habitat.",
-  "icon": "minecraft:grass_block",
-  "sortnum": 2
-}

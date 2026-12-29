@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=south": { "model": "bugsandbiomes:block/breeding_terrarium" },
+    "facing=west": { "model": "bugsandbiomes:block/breeding_terrarium", "y": 90 },
+    "facing=north": { "model": "bugsandbiomes:block/breeding_terrarium", "y": 180 },
+    "facing=east": { "model": "bugsandbiomes:block/breeding_terrarium", "y": 270 }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "ambientocclusion": false,
+  "textures": {
+    "pane": "bugsandbiomes:block/insect_mesh",
+    "edge": "minecraft:block/polished_andesite",
+    "particle": "#pane"
+  },
+  "elements": [
+    {
+      "from": [
+        6.96,
+        0,
+        6.96
+      ],
+      "to": [
+        9.04,
+        16,
+        9.04
+      ],
+      "faces": {
+        "north": {
+          "texture": "#edge"
+        },
+        "east": {
+          "texture": "#edge"
+        },
+        "south": {
+          "texture": "#edge"
+        },
+        "west": {
+          "texture": "#edge"
+        }
+      }
+    }
+  ]
+}

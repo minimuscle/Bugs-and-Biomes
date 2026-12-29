@@ -1,0 +1,112 @@
+{
+  "textures": {
+    "particle": "bugsandbiomes:item/bug_net_materials",
+    "materials": "bugsandbiomes:item/bug_net_materials"
+  },
+  "elements": [
+    {
+      "name": "Ash handle",
+      "from": [7.51, 1, 7.51],
+      "to": [8.49, 11.65, 8.49],
+      "faces": {
+        "north": {"uv": [0.25, 0.25, 3.75, 7.75], "texture": "#materials"},
+        "south": {"uv": [0.25, 0.25, 3.75, 7.75], "texture": "#materials"},
+        "east": {"uv": [0.25, 0.25, 3.75, 7.75], "texture": "#materials"},
+        "west": {"uv": [0.25, 0.25, 3.75, 7.75], "texture": "#materials"},
+        "up": {"uv": [0.25, 0.25, 3.75, 7.75], "texture": "#materials"},
+        "down": {"uv": [0.25, 0.25, 3.75, 7.75], "texture": "#materials"}
+      }
+    },
+    {
+      "name": "Wound cord grip",
+      "from": [7.26, 1.15, 7.26],
+      "to": [8.74, 5.65, 8.74],
+      "faces": {
+        "north": {"uv": [0.25, 8.25, 3.75, 15.75], "texture": "#materials"},
+        "south": {"uv": [0.25, 8.25, 3.75, 15.75], "texture": "#materials"},
+        "east": {"uv": [0.25, 8.25, 3.75, 15.75], "texture": "#materials"},
+        "west": {"uv": [0.25, 8.25, 3.75, 15.75], "texture": "#materials"},
+        "up": {"uv": [0.25, 8.25, 3.75, 15.75], "texture": "#materials"},
+        "down": {"uv": [0.25, 8.25, 3.75, 15.75], "texture": "#materials"}
+      }
+    },
+    {
+      "name": "Grip end cap",
+      "from": [7.16, 0.61, 7.16],
+      "to": [8.84, 1.26, 8.84],
+      "faces": {
+        "north": {"uv": [4.25, 8.25, 7.75, 11.75], "texture": "#materials"},
+        "south": {"uv": [4.25, 8.25, 7.75, 11.75], "texture": "#materials"},
+        "east": {"uv": [4.25, 8.25, 7.75, 11.75], "texture": "#materials"},
+        "west": {"uv": [4.25, 8.25, 7.75, 11.75], "texture": "#materials"},
+        "up": {"uv": [4.25, 8.25, 7.75, 11.75], "texture": "#materials"},
+        "down": {"uv": [4.25, 8.25, 7.75, 11.75], "texture": "#materials"}
+      }
+    },
+    {
+      "name": "Grip collar",
+      "from": [7.19, 5.41, 7.19],
+      "to": [8.81, 5.95, 8.81],
+      "faces": {
+        "north": {"uv": [8.25, 0.25, 11.75, 7.75], "texture": "#materials"},
+        "south": {"uv": [8.25, 0.25, 11.75, 7.75], "texture": "#materials"},
+        "east": {"uv": [8.25, 0.25, 11.75, 7.75], "texture": "#materials"},
+        "west": {"uv": [8.25, 0.25, 11.75, 7.75], "texture": "#materials"},
+        "up": {"uv": [8.25, 0.25, 11.75, 7.75], "texture": "#materials"},
+        "down": {"uv": [8.25, 0.25, 11.75, 7.75], "texture": "#materials"}
+      }
+    },
+    {
+      "name": "Hoop socket",
+      "from": [7.2, 10.32, 7.23],
+      "to": [8.8, 12.54, 8.77],
+      "faces": {
+        "north": {"uv": [8.25, 0.25, 11.75, 7.75], "texture": "#materials"},
+        "south": {"uv": [8.25, 0.25, 11.75, 7.75], "texture": "#materials"},
+        "east": {"uv": [8.25, 0.25, 11.75, 7.75], "texture": "#materials"},
+        "west": {"uv": [8.25, 0.25, 11.75, 7.75], "texture": "#materials"},
+        "up": {"uv": [8.25, 0.25, 11.75, 7.75], "texture": "#materials"},
+        "down": {"uv": [8.25, 0.25, 11.75, 7.75], "texture": "#materials"}
+      }
+    },
+    {
+      "name": "Socket band",
+      "from": [7.1, 11.78, 7.13],
+      "to": [8.9, 12.3, 8.87],
+      "faces": {
+        "north": {"uv": [4.25, 0.75, 7.75, 6.5], "texture": "#materials"},
+        "south": {"uv": [4.25, 0.75, 7.75, 6.5], "texture": "#materials"},
+        "east": {"uv": [4.25, 0.75, 7.75, 6.5], "texture": "#materials"},
+        "west": {"uv": [4.25, 0.75, 7.75, 6.5], "texture": "#materials"},
+        "up": {"uv": [4.25, 0.75, 7.75, 6.5], "texture": "#materials"},
+        "down": {"uv": [4.25, 0.75, 7.75, 6.5], "texture": "#materials"}
+      }
+    },
+    {
+      "name": "Front socket rivet",
+      "from": [7.79, 11.05, 7.08],
+      "to": [8.21, 11.47, 7.24],
+      "faces": {
+        "north": {"uv": [8.25, 8.25, 11.75, 11.75], "texture": "#materials"},
+        "south": {"uv": [8.25, 8.25, 11.75, 11.75], "texture": "#materials"},
+        "east": {"uv": [8.25, 8.25, 11.75, 11.75], "texture": "#materials"},
+        "west": {"uv": [8.25, 8.25, 11.75, 11.75], "texture": "#materials"},
+        "up": {"uv": [8.25, 8.25, 11.75, 11.75], "texture": "#materials"},
+        "down": {"uv": [8.25, 8.25, 11.75, 11.75], "texture": "#materials"}
+      }
+    },
+    {
+      "name": "Rear socket rivet",
+      "from": [7.79, 11.05, 8.76],
+      "to": [8.21, 11.47, 8.92],
+      "faces": {
+        "north": {"uv": [8.25, 8.25, 11.75, 11.75], "texture": "#materials"},
+        "south": {"uv": [8.25, 8.25, 11.75, 11.75], "texture": "#materials"},
+        "east": {"uv": [8.25, 8.25, 11.75, 11.75], "texture": "#materials"},
+        "west": {"uv": [8.25, 8.25, 11.75, 11.75], "texture": "#materials"},
+        "up": {"uv": [8.25, 8.25, 11.75, 11.75], "texture": "#materials"},
+        "down": {"uv": [8.25, 8.25, 11.75, 11.75], "texture": "#materials"}
+      }
+    }
+  ]
+}

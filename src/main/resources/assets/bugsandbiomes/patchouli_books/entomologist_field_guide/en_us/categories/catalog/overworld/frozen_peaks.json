@@ -1,6 +1,0 @@
-{
-  "name": "biome.minecraft.frozen_peaks",
-  "description": "$(bugsandbiomes_count:catalog/overworld/frozen_peaks)",
-  "icon": "minecraft:packed_ice",
-  "parent": "bugsandbiomes:catalog/overworld/mountains"
-}

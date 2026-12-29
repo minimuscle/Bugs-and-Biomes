@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " CC",
+    "GRS",
+    "IC "
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "G": {
+      "item": "bugsandbiomes:spray_gland"
+    },
+    "R": {
+      "item": "bugsandbiomes:reaction_chamber"
+    },
+    "S": {
+      "item": "bugsandbiomes:reinforced_shell"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "id": "bugsandbiomes:bombardier_beetle_cannon"
+  }
+}

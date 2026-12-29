@@ -1,6 +1,0 @@
-{
-  "name": "biome.minecraft.snowy_slopes",
-  "description": "$(bugsandbiomes_count:catalog/overworld/snowy_slopes)",
-  "icon": "minecraft:snow_block",
-  "parent": "bugsandbiomes:catalog/overworld/mountains"
-}

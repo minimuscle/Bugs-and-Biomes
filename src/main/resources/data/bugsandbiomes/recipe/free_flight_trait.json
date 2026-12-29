@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "minecraft:elytra"
+    },
+    {
+      "item": "bugsandbiomes:iridescent_scales"
+    },
+    {
+      "item": "bugsandbiomes:iridescent_scales"
+    },
+    {
+      "item": "bugsandbiomes:wing_membrane"
+    },
+    {
+      "item": "bugsandbiomes:wing_membrane"
+    },
+    {
+      "item": "bugsandbiomes:silk"
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    }
+  ],
+  "result": {
+    "id": "bugsandbiomes:free_flight_trait"
+  }
+}

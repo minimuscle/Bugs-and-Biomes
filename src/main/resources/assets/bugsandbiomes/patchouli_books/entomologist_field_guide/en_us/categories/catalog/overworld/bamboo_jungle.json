@@ -1,6 +1,0 @@
-{
-  "name": "biome.minecraft.bamboo_jungle",
-  "description": "$(bugsandbiomes_count:catalog/overworld/bamboo_jungle)",
-  "icon": "minecraft:bamboo",
-  "parent": "bugsandbiomes:catalog/overworld/woodlands"
-}

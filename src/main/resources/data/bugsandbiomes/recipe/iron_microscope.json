@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minecraft:paper"
+  },
+  "base": [
+    {
+      "item": "bugsandbiomes:copper_microscope"
+    }
+  ],
+  "addition": {
+    "item": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "bugsandbiomes:iron_microscope"
+  }
+}

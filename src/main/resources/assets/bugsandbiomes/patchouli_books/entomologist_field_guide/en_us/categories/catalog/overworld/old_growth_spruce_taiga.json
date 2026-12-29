@@ -1,6 +1,0 @@
-{
-  "name": "biome.minecraft.old_growth_spruce_taiga",
-  "description": "$(bugsandbiomes_count:catalog/overworld/old_growth_spruce_taiga)",
-  "icon": "minecraft:spruce_log",
-  "parent": "bugsandbiomes:catalog/overworld/woodlands"
-}

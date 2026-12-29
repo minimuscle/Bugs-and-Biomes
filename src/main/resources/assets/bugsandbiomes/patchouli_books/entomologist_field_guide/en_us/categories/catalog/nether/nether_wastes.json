@@ -1,7 +1,0 @@
-{
-  "name": "biome.minecraft.nether_wastes",
-  "description": "$(bugsandbiomes_count:catalog/nether/nether_wastes)",
-  "icon": "minecraft:netherrack",
-  "parent": "bugsandbiomes:catalog/nether",
-  "sortnum": 0
-}

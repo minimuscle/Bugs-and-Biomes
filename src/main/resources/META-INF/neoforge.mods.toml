@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="bugsandbiomes"
+version="${version}"
+displayName="Bugs and Biomes"
+logoFile="assets/bugsandbiomes/icon.png"
+description="Become an Entomologist. Explore Minecraft’s biomes in search of bugs, study them in their natural habitats, and fill out your Entomologist Field Guide one discovery at a time."
+
+[[mixins]]
+config="bugsandbiomes.mixins.json"
+
+[[dependencies.bugsandbiomes]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268,21.2)"
+
+[[dependencies.bugsandbiomes]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "bugsandbiomes:compound_lens"
+    },
+    {
+      "item": "bugsandbiomes:compound_lens"
+    },
+    {
+      "item": "minecraft:green_dye"
+    },
+    {
+      "item": "bugsandbiomes:silk"
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    }
+  ],
+  "result": {
+    "id": "bugsandbiomes:observation_goggles_trait"
+  }
+}

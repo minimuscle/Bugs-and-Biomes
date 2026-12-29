@@ -1,6 +1,0 @@
-{
-  "name": "biome.minecraft.old_growth_birch_forest",
-  "description": "$(bugsandbiomes_count:catalog/overworld/old_growth_birch_forest)",
-  "icon": "minecraft:birch_log",
-  "parent": "bugsandbiomes:catalog/overworld/woodlands"
-}
